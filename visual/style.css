@@ -1,0 +1,87 @@
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+:root {
+  color-scheme: light;
+  font: 16px/1.55 system-ui, "Malgun Gothic", sans-serif;
+  color: #1d302e;
+  background: #f6f6f0;
+  font-variant-numeric: tabular-nums;
+  --ink: #143f39;
+  --rule: #c4cdc6;
+  --green: #00655c;
+  --red: #a43219;
+}
+body, h1, h2, p, figure { margin: 0 }
+body { word-break: keep-all; overflow-wrap: anywhere }
+main { width: min(1320px, 94%); margin: auto; padding: 24px 0 48px }
+header, .actions, .row, .legend, figcaption, .edit, .summary { display: flex; align-items: center; gap: 8px; flex-wrap: wrap }
+header, .row, figcaption, .summary { justify-content: space-between }
+h1 { font-size: clamp(1.5rem, 3vw, 2.25rem); letter-spacing: -.055em }
+h2 { font-size: 1.2rem }
+.kicker { color: var(--green); font-size: .82rem; letter-spacing: .05em; font-weight: 750 }
+button, select, input { min-height: 44px; font: inherit; color: var(--ink); border: 1px solid #92a49c; background: white; border-radius: 4px; max-width: 100%; min-width: 0; padding: 6px 10px }
+button, select, summary, .switch { cursor: pointer }
+button { font-weight: 650 }
+button:hover, select:hover { background: #e7f2eb }
+button:first-child { background: var(--ink); color: white; border-color: var(--ink) }
+:focus-visible { outline: 3px solid #026cce; outline-offset: 3px }
+.summary { margin: 16px 0 8px; padding: 4px 0; border-block: 1px solid var(--ink) }
+#status { font-weight: 700; font-size: 1.05rem }
+.switch { display: flex; min-height: 44px; align-items: center; gap: 6px }
+.switch input { margin: 0; width: 20px; min-height: 20px; accent-color: var(--green) }
+.boards { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(12px, 2vw, 30px) }
+figcaption { margin-bottom: 6px; font-size: .94rem }
+figcaption b { font-size: 1.1rem }
+svg { display: block; width: 100%; height: auto; aspect-ratio: 420 / 297; box-shadow: 0 0 0 1px #87958d }
+#after { touch-action: none; user-select: none }
+#after [data-index] { cursor: grab }
+#after:active [data-index] { cursor: grabbing }
+.legend { gap: 6px 16px; margin: 12px 0 2px; font-size: .9rem }
+.legend span { display: flex; align-items: center; gap: 5px }
+i { display: inline-grid; place-items: center; width: 18px; height: 18px; border: 1px solid #0002; font: bold 16px/1 sans-serif; color: white }
+.blank { background: #b6e4de }
+.fragment { background: #8c84bb }
+.crowd { background: #f5b19c }
+.more { background: var(--red) }
+.less { background: var(--green) }
+#impact { margin: 4px 0 12px; font-weight: 650 }
+.edit { padding: 12px 0; border-block: 1px solid var(--rule); align-items: end; gap: 10px }
+.edit label { flex: 1 1 80px; min-width: 0; font-size: .9rem; font-weight: 700 }
+.edit label:first-child { flex: 2 1 190px }
+.edit input, select { margin-top: 4px; width: 100%; font-size: 1rem }
+[aria-invalid="true"] { border: 2px solid var(--red) }
+#warning, .bad { color: var(--red); font-weight: bold }
+.good { color: var(--green); font-weight: bold }
+.note, details { color: #435551; font-size: .92rem }
+.note, #warning:not(:empty), #safety { margin-top: 6px }
+.results { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 4% }
+table { border-collapse: collapse; width: 100%; text-align: right }
+th, td { padding: 7px; border-bottom: 1px solid var(--rule) }
+th:first-child { text-align: left; padding-left: 0 }
+thead, h2 { border-bottom: 1px solid var(--ink) }
+h2 { padding: 7px 0 }
+#groups { margin-top: 12px }
+details { margin-top: 20px; border-top: 1px solid var(--rule) }
+summary { padding: 12px 0; color: var(--ink); font-weight: 700 }
+details p { margin-bottom: 8px }
+@media(max-width: 900px) {
+  .results { grid-template-columns: 1fr; gap: 16px }
+  .edit { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)) }
+  .edit label:first-child { grid-column: 1 / -1 }
+}
+@media(max-width: 680px) {
+  main { width: calc(100% - 32px); padding-top: 12px }
+  .boards { grid-template-columns: minmax(0,1fr) }
+  .actions { width: 100%; gap: 5px }
+  button { flex: 1 1 auto; padding: 6px 4px; font-size: .88rem }
+  .summary { margin-top: 10px; gap: 0 }
+  #status { font-size: .96rem }
+  figcaption { font-size: .85rem; margin-bottom: 3px }
+  figcaption b { font-size: 1rem }
+  .legend { font-size: .82rem; column-gap: 10px }
+  .edit { gap: 6px }
+  .edit input { padding-inline: 4px; appearance: textfield; -moz-appearance: textfield }
+  .edit input::-webkit-inner-spin-button { appearance: none }
+  th, td { padding: 8px 2px; font-size: .87rem }
+  .note { font-size: .86rem }
+}
