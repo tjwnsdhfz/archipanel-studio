@@ -23,7 +23,7 @@ button, select, input { min-height: 44px; font: inherit; color: var(--ink); bord
 button, select, summary, .switch { cursor: pointer }
 button { font-weight: 650 }
 button:hover, select:hover { background: #e7f2eb }
-button:first-child { background: var(--ink); color: white; border-color: var(--ink) }
+#improve { background: #1452cc; color: white; border-color: #1452cc }
 :focus-visible { outline: 3px solid #026cce; outline-offset: 3px }
 .summary { margin: 16px 0 8px; padding: 4px 0; border-block: 1px solid var(--ink) }
 #status { font-weight: 700; font-size: 1.05rem }
