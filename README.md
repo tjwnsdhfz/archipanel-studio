@@ -1,8 +1,10 @@
 ## 패널 배치 실험 · 렌더 프레임을 10mm 올리면?
 
+[브라우저에서 바로 실행](https://tjwnsdhfz.github.io/labs/archipanel-studio/index.html) · [오프라인 파일](visual/index.html) · [벡터 원본](visual/preview.svg)
+
 [오프라인 실험 열기](visual/index.html) · 420 × 297mm 샘플의 요소 6개를 끌거나 좌표와 크기를 입력해 원본과 수정본의 여백·밀도를 비교합니다.
 
-[![렌더 프레임을 10mm 올린 예시. 밀도 균형 88.72점에서 92.06점, 빈 칸 414개에서 427개로 변화](visual/preview.svg)](visual/index.html)
+[![렌더 프레임을 10mm 올린 예시. 밀도 균형 88.72점에서 92.06점, 빈 칸 414개에서 427개로 변화](visual/cover.png)](https://tjwnsdhfz.github.io/labs/archipanel-studio/index.html)
 
 저장소를 내려받고 `visual/index.html`을 브라우저에서 직접 여세요. 수정본에 초점을 두면 방향키로 1mm, Shift와 함께 5mm씩 움직입니다. 예시와 초기화는 기존 편집을 지웁니다.
 

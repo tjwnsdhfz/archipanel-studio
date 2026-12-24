@@ -2,7 +2,7 @@
 [hidden] { display: none !important }
 :root {
   color-scheme: light;
-  font: 16px/1.55 system-ui, "Malgun Gothic", sans-serif;
+  font: 16px/1.55 Pretendard,sans-serif;
   color: #1d302e;
   background: #f6f6f0;
   font-variant-numeric: tabular-nums;
@@ -38,7 +38,7 @@ svg { display: block; width: 100%; height: auto; aspect-ratio: 420 / 297; box-sh
 #after:active [data-index] { cursor: grabbing }
 .legend { gap: 6px 16px; margin: 12px 0 2px; font-size: .9rem }
 .legend span { display: flex; align-items: center; gap: 5px }
-i { display: inline-grid; place-items: center; width: 18px; height: 18px; border: 1px solid #0002; font: bold 16px/1 sans-serif; color: white }
+i { display: inline-grid; place-items: center; width: 18px; height: 18px; border: 1px solid #0002; font: bold 16px/1 Pretendard,sans-serif; color: white }
 .blank { background: #b6e4de }
 .fragment { background: #8c84bb }
 .crowd { background: #f5b19c }

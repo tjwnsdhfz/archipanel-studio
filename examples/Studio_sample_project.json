@@ -28,13 +28,13 @@
     {
       "id": "sample-kicker", "boardId": "sample-board", "type": "text", "name": "분류 문구",
       "xMm": 15, "yMm": 14, "widthMm": 120, "heightMm": 8, "rotationDeg": 0, "opacity": 1, "visible": true, "locked": false,
-      "text": "ARCHITECTURE / WORKING BOARD 01", "fontFamily": "Malgun Gothic", "fontSizePt": 8, "lineHeight": 1.2, "letterSpacingPt": 0,
+      "text": "ARCHITECTURE / WORKING BOARD 01", "fontFamily": "Pretendard", "fontSizePt": 8, "lineHeight": 1.2, "letterSpacingPt": 0,
       "align": "left", "verticalAlign": "top", "color": "#C85D32", "weight": 600, "italic": false, "underline": false, "autoSize": false, "styleRole": "caption"
     },
     {
       "id": "sample-title", "boardId": "sample-board", "type": "text", "name": "패널 제목",
       "xMm": 15, "yMm": 27, "widthMm": 255, "heightMm": 32, "rotationDeg": 0, "opacity": 1, "visible": true, "locked": false,
-      "text": "SITE / CONCEPT / SYSTEM", "fontFamily": "Malgun Gothic", "fontSizePt": 31, "lineHeight": 1.05, "letterSpacingPt": -0.3,
+      "text": "SITE / CONCEPT / SYSTEM", "fontFamily": "Pretendard", "fontSizePt": 31, "lineHeight": 1.05, "letterSpacingPt": -0.3,
       "align": "left", "verticalAlign": "top", "color": "#191A18", "weight": 700, "italic": false, "underline": false, "autoSize": false, "styleRole": "title"
     },
     {
